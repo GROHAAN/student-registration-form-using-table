@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+</head>
+<body>
+
+
+    <form action= "/server" method="post" >
+        <fieldset>
+            <legend>My Info</legend>
+            <label for="name">Name</label>
+        <input type="text" name="Name" id="Name" required placeholder="enter your name" maxlength="6">
+        <br><br>
+        <hr>
+        <label for="email">E-mail</label>
+        <input type="email" name="email" id="email" required placeholder="enter your email" maxlength="15">
+        <br><br>
+        <hr>
+        <label for="password">password</label>
+        <input type="password" name="password" id="password" required placeholder="enter your password" maxlength="8">
+
+        <br><br>
+        <hr>
+            <label for="mobile">Mobile no. dede</label>
+        <input type="tel" name="tel no" id="mobile" >
+        <hr>
+        <label for="num">Mobile no.</label>
+        <input type="number" name="num" id="num">
+        <br><br><hr>
+
+        <label for="gender">Gender</label>
+        <input type="radio" name="gender" id="male">
+        <label for="gender">male</label>
+        <input type="radio" name="gender" id="female">
+        <label for="female">female</label>
+        <br><br><hr>
+        <br>
+        
+        <label for="hobby">cricket</label>
+        <input type="checkbox" name="hobby" id="cricket" value="cricket">
+        <label for="hobby">Football</label>
+        <input type="checkbox" name="hobby" id="football" value="football">
+        
+        
+<br>
+<hr>
+<br>
+<label for="address">Address</label>
+<br>
+<textarea name="address" id="address" cols="30" rows="10" placeholder="adasfsf" ></textarea>
+<hr>
+<hr><br>
+<label for="file">File</label><br>
+<input type="file" name="file" id="file">
+<br>
+<hr>
+        <button type="submit">Submit</button>
+
+        <br>
+
+        <label for="date">Date</label>
+        <select name="date" id="date"><option value="">Date</option>
+        <option value="as">asfs</option>
+        </select>
+
+        </fieldset>
+
+
+        
+    </form>
+</body>
+</html>
